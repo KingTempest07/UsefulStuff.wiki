@@ -2,7 +2,7 @@ Contains tools for Unity's vectors
 
 ***
 
-### DegreesToVector:
+### DegreesToVector
 
 `DegreesToVector(this float input)`
 
